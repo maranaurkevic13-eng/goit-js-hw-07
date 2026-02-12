@@ -1,9 +1,9 @@
-const login = document.guerySelector(".login-form");
+const login = document.querySelector(".login-form");
 
-login.addEventListen = ("submit", event => {
+login.addEventListener = ("submit", event => {
     event.preventDefault();
 
-    const { email, password } = form.elements;
+    const { email, password } = login.elements;
     
     const emailValue = email.value.trim();
     const passwordValue = password.value.trim();
@@ -19,5 +19,5 @@ login.addEventListen = ("submit", event => {
     };
     console.log(formData);
 
-    form.reset();
+    login.reset();
 })
