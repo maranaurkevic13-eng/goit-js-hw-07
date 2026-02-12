@@ -25,10 +25,13 @@ const images = [
   }
 ];
 
-const gallery = document.querySelector(".gallery")
+const gallery = document.querySelector(".gallery");
 
-const res = gallery
-  .map(({ url, alt }) => `<li class="gallery-item"><img src="${url}" alt="${alt}" class="gallery-img"></li>`)
+const res = images
+  .map(
+    ({ url, alt }) =>
+      `<li class="gallery-item"><img src="${url}" alt="${alt}" class="gallery-img"></li>`
+  )
   .join("");
 
-gallery.insertAdjacentHTML("beforeend", markup);
+gallery.insertAdjacentHTML("beforeend", res);
